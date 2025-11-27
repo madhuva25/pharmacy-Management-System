@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+target/
+.m2/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# Build outputs
+dist/
+build/
+*.jar
+*.war
+
+# Logs
+*.log
+logs/
+
+# Environment
+.env
+.env.local
+
+# Database
+*.sql
+*.db
+
+# Sensitive files
+application-local.properties
+**/application.properties
